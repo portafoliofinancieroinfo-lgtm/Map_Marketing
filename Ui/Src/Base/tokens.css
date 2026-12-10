@@ -26,6 +26,60 @@
   --radio-tarjeta: 12px;
   --radio-control: 8px;
   --radio-pildora: 999px;
+
+  /* Tokens consolidados desde estudio.css */
+  --color-est-01: rgba(13, 4, 58, 0.68);
+  --color-est-02: rgba(184, 195, 232, 0.05);
+  --color-est-03: #000000;
+  --color-est-04: rgba(0, 0, 0, 0.45);
+  --color-est-05: rgba(249, 175, 237, 0.16);
+  --color-est-06: rgba(249, 175, 237, 0.4);
+  --color-est-07: rgba(184, 195, 232, 0.22);
+  --color-est-08: rgba(13, 4, 58, 0.14);
+  --color-est-09: rgba(184, 195, 232, 0.3);
+  --color-est-10: rgba(32, 111, 227, 0.12);
+  --color-est-11: rgba(184, 195, 232, 0.14);
+  --color-est-12: rgba(112, 232, 168, 0.16);
+  --color-est-13: #70e8a8;
+  --color-est-14: rgba(112, 232, 168, 0.45);
+  --color-est-15: #e8b846;
+  --color-est-16: rgba(112, 232, 168, 0.35);
+  --color-est-17: rgba(249, 175, 237, 0.45);
+  --color-est-18: rgba(249, 175, 237, 0.1);
+  --color-est-19: rgba(112, 144, 232, 0.45);
+  --color-est-20: rgba(32, 111, 227, 0.2);
+  --color-est-21: rgba(249, 175, 237, 0.5);
+  --color-est-22: rgba(249, 175, 237, 0.18);
+  --color-est-23: rgba(232, 184, 70, 0.5);
+  --color-est-24: rgba(232, 184, 70, 0.16);
+  --color-est-25: rgba(32, 111, 227, 0.5);
+  --color-est-26: rgba(32, 111, 227, 0.14);
+  --color-est-27: rgba(112, 144, 232, 0.12);
+  --color-est-28: #f5d580;
+  --color-est-29: rgba(232, 184, 70, 0.18);
+  --color-est-30: rgba(232, 184, 70, 0.52);
+  --color-est-31: #8cf0bc;
+  --color-est-32: rgba(112, 232, 168, 0.18);
+  --color-est-33: rgba(112, 232, 168, 0.52);
+  --color-est-34: rgba(112, 232, 168, 0.55);
+  --color-est-35: rgba(249, 175, 237, 0.08);
+  --color-est-36: rgba(112, 144, 232, 0.48);
+  --color-est-37: rgba(32, 111, 227, 0.18);
+  --color-est-38: rgba(249, 175, 237, 0.55);
+  --color-est-39: rgba(112, 232, 168, 0.5);
+  --color-est-40: rgba(112, 232, 168, 0.14);
+  --color-est-41: rgba(232, 184, 70, 0.14);
+  --color-est-42: rgba(249, 175, 237, 0.14);
+  --color-est-43: rgba(112, 144, 232, 0.4);
+  --color-est-44: rgba(32, 111, 227, 0.28);
+  --color-est-45: rgba(249, 175, 237, 0.52);
+  --color-est-46: rgba(249, 175, 237, 0.24);
+  --color-est-47: rgba(32, 111, 227, 0.3);
+  --color-est-48: rgba(112, 144, 232, 0.16);
+  --color-est-49: rgba(32, 111, 227, 0.1);
+  --color-est-50: rgba(232, 184, 70, 0.38);
+  --color-est-51: rgba(249, 175, 237, 0.42);
+  --color-est-52: rgba(112, 144, 232, 0.35);
 }
 
 :root[data-tema="negro"] {
