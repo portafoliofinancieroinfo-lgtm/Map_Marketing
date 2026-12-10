@@ -323,7 +323,7 @@ textarea {
 }
 
 .boton-primario:hover {
-  background: color-mix(in srgb, var(--color-acento-primario) 86%, #ffffff);
+  background: color-mix(in srgb, var(--color-acento-primario) 86%, var(--color-superficie-clara));
 }
 
 .boton-secundario {
@@ -399,7 +399,7 @@ textarea {
 
 .panel-claro .campo-etiqueta,
 .panel-claro .texto-tenue {
-  color: rgba(13, 4, 58, 0.68);
+  color: var(--color-est-01);
 }
 
 /* Lienzo */
@@ -444,9 +444,9 @@ textarea {
   border-radius: var(--radio-panel);
   border: var(--borde-oscuro);
   background:
-    linear-gradient(rgba(184, 195, 232, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(184, 195, 232, 0.05) 1px, transparent 1px),
-    color-mix(in srgb, var(--color-fondo-profundo) 85%, #000000);
+    linear-gradient(var(--color-est-02) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-est-02) 1px, transparent 1px),
+    color-mix(in srgb, var(--color-fondo-profundo) 85%, var(--color-est-03));
   background-size: 24px 24px;
 }
 
@@ -459,7 +459,7 @@ textarea {
   border-radius: 16px;
   overflow: hidden;
   transition: transform 0.2s ease, opacity 0.2s ease;
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 24px 60px var(--color-est-04);
 }
 
 .pieza-preview.formato-4-5 {
@@ -515,9 +515,9 @@ textarea {
 }
 
 .pieza-tema-oscuro .pieza-badge {
-  background: rgba(249, 175, 237, 0.16);
+  background: var(--color-est-05);
   color: var(--color-acento-creativo);
-  border: 1px solid rgba(249, 175, 237, 0.4);
+  border: 1px solid var(--color-est-06);
 }
 
 .pieza-tema-claro .pieza-badge {
@@ -549,11 +549,11 @@ textarea {
   gap: 12px;
   padding-top: 14px;
   border-top: 1px solid currentColor;
-  border-top-color: rgba(184, 195, 232, 0.22);
+  border-top-color: var(--color-est-07);
 }
 
 .pieza-tema-claro .pieza-pie {
-  border-top-color: rgba(13, 4, 58, 0.14);
+  border-top-color: var(--color-est-08);
 }
 
 .pieza-cta {
@@ -603,7 +603,7 @@ textarea {
   width: 22px;
   height: 22px;
   border-radius: 6px;
-  border: 1px solid rgba(184, 195, 232, 0.3);
+  border: 1px solid var(--color-est-09);
 }
 
 /* Referentes */
@@ -617,7 +617,7 @@ textarea {
   padding: 4px 8px;
   border-radius: var(--radio-control);
   border: var(--borde-oscuro);
-  background: rgba(32, 111, 227, 0.12);
+  background: var(--color-est-10);
   font-size: 11.5px;
   color: var(--color-texto-frio);
 }
@@ -683,7 +683,7 @@ textarea {
   width: 100%;
   height: 10px;
   border-radius: var(--radio-pildora);
-  background: rgba(184, 195, 232, 0.14);
+  background: var(--color-est-11);
   overflow: hidden;
 }
 
@@ -840,9 +840,9 @@ textarea {
 }
 
 .pildora-estado.disponible {
-  background: rgba(112, 232, 168, 0.16);
-  color: #70e8a8;
-  border: 1px solid rgba(112, 232, 168, 0.45);
+  background: var(--color-est-12);
+  color: var(--color-est-13);
+  border: 1px solid var(--color-est-14);
 }
 
 .formulario-grid {
@@ -860,7 +860,7 @@ textarea {
   padding: 14px;
   border-radius: var(--radio-control);
   border: var(--borde-oscuro);
-  background: color-mix(in srgb, var(--color-fondo-profundo) 90%, #000000);
+  background: color-mix(in srgb, var(--color-fondo-profundo) 90%, var(--color-est-03));
   color: var(--color-superficie-clara);
   font-family: var(--fuente-mono);
   font-size: 12.5px;
@@ -938,18 +938,18 @@ textarea {
 }
 
 .puntaje-circulo.puntaje-alto {
-  border-color: #70e8a8;
-  color: #70e8a8;
+  border-color: var(--color-est-13);
+  color: var(--color-est-13);
 }
 
 .puntaje-circulo.puntaje-medio {
-  border-color: #e8b846;
-  color: #e8b846;
+  border-color: var(--color-est-15);
+  color: var(--color-est-15);
 }
 
 .puntaje-circulo.puntaje-bajo {
-  border-color: #f9afed;
-  color: #f9afed;
+  border-color: var(--color-acento-creativo);
+  color: var(--color-acento-creativo);
 }
 
 .puntaje-valor {
@@ -986,11 +986,11 @@ textarea {
 }
 
 .check-item.check-ok {
-  border-color: rgba(112, 232, 168, 0.35);
+  border-color: var(--color-est-16);
 }
 
 .check-item.check-error {
-  border-color: rgba(249, 175, 237, 0.45);
+  border-color: var(--color-est-17);
 }
 
 .check-cabecera {
@@ -1012,12 +1012,12 @@ textarea {
 }
 
 .icono-check-ok {
-  color: #70e8a8;
+  color: var(--color-est-13);
   flex-shrink: 0;
 }
 
 .icono-check-error {
-  color: #f9afed;
+  color: var(--color-acento-creativo);
   flex-shrink: 0;
 }
 
@@ -1112,8 +1112,8 @@ textarea {
   gap: 8px;
   padding: 8px 10px;
   border-radius: var(--radio-control);
-  border: 1px solid rgba(249, 175, 237, 0.4);
-  background: rgba(249, 175, 237, 0.1);
+  border: 1px solid var(--color-est-06);
+  background: var(--color-est-18);
   color: var(--color-superficie-clara);
   font-size: 12.5px;
   line-height: 1.4;
@@ -1161,27 +1161,27 @@ textarea {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.03em;
-  border: 1px solid rgba(112, 144, 232, 0.45);
-  background: rgba(32, 111, 227, 0.2);
+  border: 1px solid var(--color-est-19);
+  background: var(--color-est-20);
   color: var(--color-superficie-clara);
 }
 
 .badge-impacto.impacto-alto {
-  border-color: rgba(249, 175, 237, 0.5);
-  background: rgba(249, 175, 237, 0.18);
+  border-color: var(--color-est-21);
+  background: var(--color-est-22);
   color: var(--color-acento-creativo);
 }
 
 .badge-impacto.impacto-medio {
-  border-color: rgba(232, 184, 70, 0.5);
-  background: rgba(232, 184, 70, 0.16);
-  color: #e8b846;
+  border-color: var(--color-est-23);
+  background: var(--color-est-24);
+  color: var(--color-est-15);
 }
 
 .badge-impacto.impacto-bajo {
-  border-color: rgba(112, 232, 168, 0.45);
-  background: rgba(112, 232, 168, 0.16);
-  color: #70e8a8;
+  border-color: var(--color-est-14);
+  background: var(--color-est-12);
+  color: var(--color-est-13);
 }
 
 .lista-fases {
@@ -1261,8 +1261,8 @@ textarea {
   gap: 12px;
   padding: 14px 16px;
   border-radius: var(--radio-tarjeta);
-  border: 1px solid rgba(32, 111, 227, 0.5);
-  background: rgba(32, 111, 227, 0.14);
+  border: 1px solid var(--color-est-25);
+  background: var(--color-est-26);
 }
 
 /* Chat Automatico Todo-en-Uno */
@@ -1358,7 +1358,7 @@ textarea {
 
 .chat-modo-pill:hover:not(:disabled) {
   color: var(--color-superficie-clara);
-  background: rgba(112, 144, 232, 0.12);
+  background: var(--color-est-27);
 }
 
 .chat-modo-pill.activo {
@@ -1368,15 +1368,15 @@ textarea {
 }
 
 .chat-modo-pill.modo-plan.activo {
-  color: #f5d580;
-  background: rgba(232, 184, 70, 0.18);
-  border-color: rgba(232, 184, 70, 0.52);
+  color: var(--color-est-28);
+  background: var(--color-est-29);
+  border-color: var(--color-est-30);
 }
 
 .chat-modo-pill.modo-swarm.activo {
-  color: #8cf0bc;
-  background: rgba(112, 232, 168, 0.18);
-  border-color: rgba(112, 232, 168, 0.52);
+  color: var(--color-est-31);
+  background: var(--color-est-32);
+  border-color: var(--color-est-33);
 }
 
 .chat-modo-pill:disabled {
@@ -1406,9 +1406,9 @@ textarea {
 }
 
 .chat-toggle-archivos.activo {
-  color: #8cf0bc;
-  background: rgba(112, 232, 168, 0.16);
-  border-color: rgba(112, 232, 168, 0.55);
+  color: var(--color-est-31);
+  background: var(--color-est-12);
+  border-color: var(--color-est-34);
 }
 
 .chat-toggle-archivos:disabled {
@@ -1443,7 +1443,7 @@ textarea {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  color: #8cf0bc;
+  color: var(--color-est-31);
 }
 
 .chat-hilo {
@@ -1510,8 +1510,8 @@ textarea {
 }
 
 .burbuja-error {
-  border-color: rgba(249, 175, 237, 0.5);
-  background: rgba(249, 175, 237, 0.08);
+  border-color: var(--color-est-21);
+  background: var(--color-est-35);
 }
 
 .chat-burbuja-meta {
@@ -1538,21 +1538,21 @@ textarea {
   border-radius: var(--radio-pildora);
   font-size: 11px;
   font-weight: 700;
-  border: 1px solid rgba(112, 144, 232, 0.48);
-  background: rgba(32, 111, 227, 0.18);
+  border: 1px solid var(--color-est-36);
+  background: var(--color-est-37);
   color: var(--color-superficie-clara);
 }
 
 .chat-badge-ambito.es-propia {
-  border-color: rgba(249, 175, 237, 0.55);
-  background: rgba(249, 175, 237, 0.16);
+  border-color: var(--color-est-38);
+  background: var(--color-est-05);
   color: var(--color-acento-creativo);
 }
 
 .chat-badge-ambito.es-externa {
-  border-color: rgba(112, 232, 168, 0.5);
-  background: rgba(112, 232, 168, 0.14);
-  color: #8cf0bc;
+  border-color: var(--color-est-39);
+  background: var(--color-est-40);
+  color: var(--color-est-31);
 }
 
 .chat-hora {
@@ -1604,18 +1604,18 @@ textarea {
 }
 
 .chat-puntaje-pill.puntaje-alto {
-  color: #70e8a8;
-  background: rgba(112, 232, 168, 0.14);
+  color: var(--color-est-13);
+  background: var(--color-est-40);
 }
 
 .chat-puntaje-pill.puntaje-medio {
-  color: #e8b846;
-  background: rgba(232, 184, 70, 0.14);
+  color: var(--color-est-15);
+  background: var(--color-est-41);
 }
 
 .chat-puntaje-pill.puntaje-bajo {
-  color: #f9afed;
-  background: rgba(249, 175, 237, 0.14);
+  color: var(--color-acento-creativo);
+  background: var(--color-est-42);
 }
 
 .chat-checks-lista {
@@ -1654,8 +1654,8 @@ textarea {
   gap: 5px;
   padding: 5px 10px;
   border-radius: var(--radio-pildora);
-  border: 1px solid rgba(112, 144, 232, 0.4);
-  background: rgba(32, 111, 227, 0.14);
+  border: 1px solid var(--color-est-43);
+  background: var(--color-est-26);
   color: var(--color-superficie-clara);
   font-size: 12px;
   cursor: pointer;
@@ -1663,7 +1663,7 @@ textarea {
 }
 
 .chip-sugerencia:hover:not(:disabled) {
-  background: rgba(32, 111, 227, 0.28);
+  background: var(--color-est-44);
   border-color: var(--color-acento-primario);
 }
 
@@ -1708,7 +1708,7 @@ textarea {
 
 .chip-accion-rapida:hover:not(:disabled) {
   border-color: var(--color-acento-suave);
-  background: rgba(32, 111, 227, 0.18);
+  background: var(--color-est-37);
 }
 
 .chip-accion-rapida:disabled {
@@ -1717,11 +1717,11 @@ textarea {
 }
 
 .chip-accion-rapida.destacada {
-  border-color: rgba(249, 175, 237, 0.52);
+  border-color: var(--color-est-45);
   background: linear-gradient(
     135deg,
-    rgba(249, 175, 237, 0.16),
-    rgba(32, 111, 227, 0.2)
+    var(--color-est-05),
+    var(--color-est-20)
   );
   color: var(--color-superficie-clara);
   font-weight: 600;
@@ -1731,8 +1731,8 @@ textarea {
   border-color: var(--color-acento-creativo);
   background: linear-gradient(
     135deg,
-    rgba(249, 175, 237, 0.24),
-    rgba(32, 111, 227, 0.3)
+    var(--color-est-46),
+    var(--color-est-47)
   );
 }
 
@@ -1828,13 +1828,13 @@ textarea {
   height: 6px;
   border-radius: 999px;
   overflow: hidden;
-  background: rgba(112, 144, 232, 0.16);
+  background: var(--color-est-48);
 }
 
 .chat-barra-progreso-relleno {
   height: 100%;
   border-radius: 999px;
-  background: linear-gradient(90deg, #206fe3, #60a5fa);
+  background: linear-gradient(90deg, var(--color-acento-primario), var(--color-acento-creativo));
   transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
@@ -1869,7 +1869,7 @@ textarea {
   margin-bottom: 8px;
   border-radius: var(--radio-control);
   border: var(--borde-oscuro);
-  background: rgba(32, 111, 227, 0.1);
+  background: var(--color-est-49);
   font-size: 12px;
 }
 
@@ -1912,27 +1912,27 @@ textarea {
 }
 
 .mapa-metrica.metrica-exito {
-  border-color: rgba(112, 232, 168, 0.35);
+  border-color: var(--color-est-16);
 }
 
 .mapa-metrica.metrica-exito .mapa-metrica-valor {
-  color: #70e8a8;
+  color: var(--color-est-13);
 }
 
 .mapa-metrica.metrica-aviso {
-  border-color: rgba(232, 184, 70, 0.38);
+  border-color: var(--color-est-50);
 }
 
 .mapa-metrica.metrica-aviso .mapa-metrica-valor {
-  color: #e8b846;
+  color: var(--color-est-15);
 }
 
 .mapa-metrica.metrica-alerta {
-  border-color: rgba(249, 175, 237, 0.42);
+  border-color: var(--color-est-51);
 }
 
 .mapa-metrica.metrica-alerta .mapa-metrica-valor {
-  color: #f9afed;
+  color: var(--color-acento-creativo);
 }
 
 .mapa-tabs-barra {
@@ -2024,21 +2024,21 @@ textarea {
 }
 
 .mapa-badge-estado.estado-conectada {
-  color: #70e8a8;
-  background: rgba(112, 232, 168, 0.14);
-  border: 1px solid rgba(112, 232, 168, 0.35);
+  color: var(--color-est-13);
+  background: var(--color-est-40);
+  border: 1px solid var(--color-est-16);
 }
 
 .mapa-badge-estado.estado-sin-consumidor {
-  color: #e8b846;
-  background: rgba(232, 184, 70, 0.14);
-  border: 1px solid rgba(232, 184, 70, 0.38);
+  color: var(--color-est-15);
+  background: var(--color-est-41);
+  border: 1px solid var(--color-est-50);
 }
 
 .mapa-badge-estado.estado-sin-handler {
-  color: #f9afed;
-  background: rgba(249, 175, 237, 0.14);
-  border: 1px solid rgba(249, 175, 237, 0.42);
+  color: var(--color-acento-creativo);
+  background: var(--color-est-42);
+  border: 1px solid var(--color-est-51);
 }
 
 .mapa-metodo-badge {
@@ -2049,8 +2049,8 @@ textarea {
   font-family: var(--fuente-mono, monospace);
   font-size: 11px;
   font-weight: 600;
-  background: rgba(32, 111, 227, 0.18);
-  border: 1px solid rgba(112, 144, 232, 0.35);
+  background: var(--color-est-37);
+  border: 1px solid var(--color-est-52);
   color: var(--color-superficie-clara);
 }
 
@@ -2070,7 +2070,7 @@ textarea {
 
 .mapa-archivo-enlace:hover {
   border-color: var(--color-acento-suave);
-  background: rgba(32, 111, 227, 0.18);
+  background: var(--color-est-37);
 }
 
 /* Auditoria UI profunda (Fase 2) */
