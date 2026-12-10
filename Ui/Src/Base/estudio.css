@@ -373,10 +373,11 @@ textarea {
   font-size: 13.5px;
 }
 
-.campo-entrada:focus,
-.campo-area:focus,
-.campo-select:focus {
-  outline: none;
+.campo-entrada:focus-visible,
+.campo-area:focus-visible,
+.campo-select:focus-visible {
+  outline: 2px solid var(--color-acento-primario);
+  outline-offset: 2px;
   border-color: var(--color-acento-primario);
 }
 
@@ -457,7 +458,7 @@ textarea {
   padding: 28px;
   border-radius: 16px;
   overflow: hidden;
-  transition: width 0.2s ease, aspect-ratio 0.2s ease;
+  transition: transform 0.2s ease, opacity 0.2s ease;
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
 }
 
@@ -1834,7 +1835,7 @@ textarea {
   height: 100%;
   border-radius: 999px;
   background: linear-gradient(90deg, #206fe3, #60a5fa);
-  transition: width 0.3s ease;
+  transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
 .chat-barra-progreso-relleno.indeterminada {
@@ -2112,4 +2113,15 @@ textarea {
   border: var(--borde-oscuro);
   background: color-mix(in srgb, var(--color-fondo-elevado) 60%, transparent);
   font-size: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

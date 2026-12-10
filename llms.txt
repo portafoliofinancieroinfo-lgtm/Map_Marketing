@@ -1,0 +1,9 @@
+# Map_Marketing
+
+> Estudio de diseño, multimedia, redacción y publicación de contenido de marketing (familia Maps).
+
+## Documentación principal
+- [AGENTS.md](AGENTS.md): contrato operativo, fronteras y comandos de verificación.
+- [Documentacion/1_PROGRAMA.md](Documentacion/1_PROGRAMA.md): visión general y arquitectura modular.
+- [Documentacion/adr/001-arquitectura.md](Documentacion/adr/001-arquitectura.md): decisión arquitectónica.
+- [README.md](README.md): guía de ejecución en desarrollo y producción.
