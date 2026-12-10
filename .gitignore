@@ -1,0 +1,17 @@
+Datos/
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+dist/
+*.db
+*.sqlite
+*.sqlite3
+.env
+.pytest_cache/
+*.tsbuildinfo
+
+.coverage
+coverage.xml
+htmlcov/
+.ruff_cache/

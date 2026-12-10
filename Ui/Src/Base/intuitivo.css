@@ -1,0 +1,110 @@
+/* Piezas de interfaz guiada: pasos numerados, lo avanzado plegado, avisos claros. */
+
+.paso {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px 20px;
+  border-radius: var(--radio-panel);
+  border: var(--borde-oscuro);
+  background: color-mix(in srgb, var(--color-fondo-elevado) 68%, transparent);
+}
+
+.paso-cabecera {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.paso-numero {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 700;
+  background: var(--color-acento-primario);
+  color: var(--color-superficie-clara);
+}
+
+.paso-titulo {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.paso-ayuda,
+.ayuda-campo {
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--color-texto-frio);
+}
+
+.ayuda-campo {
+  margin: 2px 0 0;
+  font-size: 12px;
+}
+
+.paso-cuerpo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.avanzado {
+  border: var(--borde-oscuro);
+  border-radius: var(--radio-control);
+  background: color-mix(in srgb, var(--color-fondo-profundo) 55%, transparent);
+}
+
+.avanzado > summary {
+  cursor: pointer;
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-texto-frio);
+  list-style: none;
+}
+
+.avanzado > summary::before {
+  content: "+ ";
+  color: var(--color-acento-suave);
+}
+
+.avanzado[open] > summary::before {
+  content: "- ";
+}
+
+.avanzado-cuerpo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 4px 14px 14px;
+}
+
+.aviso {
+  padding: 10px 12px;
+  border-radius: var(--radio-control);
+  font-size: 13px;
+  line-height: 1.5;
+  border: 1px solid transparent;
+}
+
+.aviso-info {
+  background: rgba(32, 111, 227, 0.14);
+  border-color: rgba(112, 144, 232, 0.4);
+}
+
+.aviso-exito {
+  background: rgba(112, 232, 168, 0.12);
+  border-color: rgba(112, 232, 168, 0.45);
+}
+
+.aviso-alerta {
+  background: rgba(232, 184, 70, 0.14);
+  border-color: rgba(232, 184, 70, 0.55);
+}
