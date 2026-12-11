@@ -309,7 +309,7 @@ export function Flujos({
         style={{ display: "flex", flexDirection: "column", gap: "12px" }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-          <Layers size={16} color="#F9AFED" />
+          <Layers size={16} color="var(--color-foco-magenta)" />
           <strong style={{ fontSize: "14px" }}>
             Preparar una pieza para varias redes
           </strong>

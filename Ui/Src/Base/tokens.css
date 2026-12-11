@@ -80,6 +80,22 @@
   --color-est-50: rgba(232, 184, 70, 0.38);
   --color-est-51: rgba(249, 175, 237, 0.42);
   --color-est-52: rgba(112, 144, 232, 0.35);
+
+  /* Tokens adicionales para avisos, flujos, lienzo, medialab y muestras de tema */
+  --color-exito-fondo: rgba(112, 232, 168, 0.12);
+  --color-alerta-borde: rgba(232, 184, 70, 0.55);
+  --color-alerta-fondo: rgba(232, 184, 70, 0.12);
+  --color-fondo-abismo-75: rgba(13, 4, 58, 0.75);
+  --color-fondo-abismo-40: rgba(13, 4, 58, 0.4);
+  --color-azul-suave-06: rgba(32, 111, 227, 0.06);
+  --color-azul-suave-16: rgba(32, 111, 227, 0.16);
+  --color-azul-suave-32: rgba(32, 111, 227, 0.32);
+  --color-foco-magenta: #F9AFED;
+  --color-texto-lienzo-tenue: #D6DCF5;
+  --muestra-tema-grafito: linear-gradient(135deg, #1e293b 50%, #3b82f6 50%);
+  --muestra-tema-negro: linear-gradient(135deg, #09090b 50%, #52525b 50%);
+  --muestra-tema-esmeralda: linear-gradient(135deg, #064e3b 50%, #10b981 50%);
+  --muestra-tema-purpura: linear-gradient(135deg, #12084a 50%, #a855f7 50%);
 }
 
 :root[data-tema="negro"] {

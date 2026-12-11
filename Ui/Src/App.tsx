@@ -109,10 +109,10 @@ const TEMAS_ESTUDIO: Array<{
   etiqueta: string;
   muestra: string;
 }> = [
-  { id: "grafito", etiqueta: "Grafito", muestra: "linear-gradient(135deg, #1e293b 50%, #3b82f6 50%)" },
-  { id: "negro", etiqueta: "Negro", muestra: "linear-gradient(135deg, #09090b 50%, #52525b 50%)" },
-  { id: "esmeralda", etiqueta: "Esmeralda", muestra: "linear-gradient(135deg, #064e3b 50%, #10b981 50%)" },
-  { id: "purpura", etiqueta: "Púrpura", muestra: "linear-gradient(135deg, #12084a 50%, #a855f7 50%)" },
+  { id: "grafito", etiqueta: "Grafito", muestra: "var(--muestra-tema-grafito)" },
+  { id: "negro", etiqueta: "Negro", muestra: "var(--muestra-tema-negro)" },
+  { id: "esmeralda", etiqueta: "Esmeralda", muestra: "var(--muestra-tema-esmeralda)" },
+  { id: "purpura", etiqueta: "Púrpura", muestra: "var(--muestra-tema-purpura)" },
 ];
 
 const PIEZA_INICIAL: PiezaActiva = {

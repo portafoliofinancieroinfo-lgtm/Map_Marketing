@@ -456,7 +456,7 @@ export function Lienzo({ pieza, onActualizarPieza }: PropsLienzo) {
                   <img src={item.url_descarga} alt="" loading="lazy" decoding="async" />
                   <div style={{ minWidth: 0 }}>
                     <div style={{ fontSize: "13px", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{item.archivo}</div>
-                    <div style={{ fontSize: "12px", color: "#D6DCF5" }}>
+                    <div style={{ fontSize: "12px", color: "var(--color-texto-lienzo-tenue)" }}>
                       {formatearTamano(item.tamano_bytes)} · {formatearFecha(item.modificado_en)}
                     </div>
                   </div>
